@@ -12,6 +12,10 @@ README-CBS.md
 
 ## tuned_models
 
-## wandb
+## output
+
+### wandb
+
+### custom
 
 ## slurm_scripts
