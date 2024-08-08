@@ -1,5 +1,7 @@
 # llama-recipes-fertility
- 
+README.md
+README-CBS.md
+
 ## recipes
 
 ## src
@@ -8,6 +10,3 @@
 
 ## tuned_models
 
-README.md
-
-README-CBS.md
