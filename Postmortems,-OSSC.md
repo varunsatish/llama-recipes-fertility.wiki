@@ -31,9 +31,11 @@ What could be better next time?
 - model: Llama 3, pickle
 
 What happened?
-- False start. We were able to defeat some of the dependency hell, but we got stuck because we only had access to the pickle files (which 
+- False start. We were able to defeat some of the dependency hell, but we got stuck because we only had access to the pickle files (which don't work natively with llama-recipes)
+- Made some progress working with Flavio and Malte on workflow between us, them, SURF and CBS. At Wednesday group meeting we decided on a plan of action which involves sending CBS zip files of our current code. 
 
 What went well?
-- Our ability to pivot 
+- Our ability to pivot to tasks given all of our setbacks
 
 What could be better next time?
+- Improve our workflow so that we are not hampered by bottlenecks out of our control
