@@ -4,6 +4,7 @@
 - 2 nodes, 4 A100s per node
 - code: August 8 shipment + config.json, tokenizer.json, tokenizer_config.json from LLama3 file + manual changes to finetuning.py
 - model: Llama 3 8B, pickle
+- Written by Varun, with feedback from Matt [add names here if appropriate]
 
 What happened?
 - We got Cruijff working on OSSC!
@@ -29,6 +30,7 @@ What could be better next time?
 - 1 nodes, 4 A100s per node
 - code: August 8 shipment
 - model: Llama 3 8B, pickle
+- Written by Varun, with feedback from Matt [add names here if appropriate]
 
 What happened?
 - False start. We were able to defeat some of the dependency hell, but we got stuck because we only had access to the pickle files (which don't work natively with llama-recipes)
