@@ -1,7 +1,7 @@
 
 ## Wed Aug 14 09:00 - Thurs Aug 15, 2024 17:30 (AMS)
 
-- 2 nodes, 4 A100s per node
+- 2 nodes, 4 A100s per node (but 1 node did not work)
 - code: August 8 shipment + config.json, tokenizer.json, tokenizer_config.json from LLama3 file + manual changes to finetuning.py
 - model: Llama 3 8B, pickle
 - Written by Varun, with feedback from Matt [add names here if appropriate]
