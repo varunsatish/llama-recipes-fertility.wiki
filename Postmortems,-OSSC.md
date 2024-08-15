@@ -2,23 +2,38 @@
 ## Wed Aug 14 09:00 - Thurs Aug 15, 2024 17:30 (AMS)
 
 - 2 nodes, 4 A100s per node
-- code?
-- model: Llama 3-Instruct, pickle
+- code: August 8 shipment + config.json, tokenizer.json, tokenizer_config.json from LLama3 file + manual changes to finetuning.py
+- model: Llama 3, pickle
 
 What happened?
+- We got Cruijff working on OSSC!
+- We did not gather data about all of our experiments
+- Many issues were related to not specifying enough CPUs
+- Learned that we need to manually specify using 72 GPUs in OSSC (using the slurm file)
+- Our throughput was originally very low (50 tps). We verified this was fixed after figuring out the CPU issue. Now we are getting around the same throughput in both Snellius and OSSC (~800 tps on minimum_working_example)
+- Juanky thinks this is still low -- need to troubleshoot more
+- Only 1 node was working 
 
 What went well?
+- We sprinted and achieved a goal 
+- Our troubleshooting was efficient
+- Came up with clear next steps for the next week
 
 What could be better next time?
+- Tracking changes and tracking experiments
+- Making sure all of our code is in the environment before our booking commences 
+- Incurring less technical debt
 
 ## Mon Aug 12 09:00 - 17:30 (AMS)
 
 - 1 nodes, 4 A100s per node
-- code?
-- model: Llama 3-Instruct, pickle
+- code: August 8 shipment
+- model: Llama 3, pickle
 
 What happened?
+- False start. We were able to defeat some of the dependency hell, but we got stuck because we only had access to the pickle files (which 
 
 What went well?
+- Our ability to pivot 
 
 What could be better next time?
