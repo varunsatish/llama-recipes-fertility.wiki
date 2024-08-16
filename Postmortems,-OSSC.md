@@ -25,6 +25,8 @@ What could be better next time?
 - Making sure all of our code is in the environment before our booking commences 
 - Incurring less technical debt
 
+Any manual code changes that need to come out of the OSSC?
+
 ## Mon Aug 12 09:00 - 17:30 (AMS)
 
 - 1 nodes, 4 A100s per node
@@ -41,3 +43,5 @@ What went well?
 
 What could be better next time?
 - Improve our workflow so that we are not hampered by bottlenecks out of our control
+
+Any manual code changes that need to come out of the OSSC?
