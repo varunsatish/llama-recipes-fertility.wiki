@@ -2,7 +2,7 @@
 ## Wed Aug 14 09:00 - Thurs Aug 15, 2024 17:30 (AMS)
 
 - 2 nodes, 4 A100s per node (but 1 node did not work)
-- code: August 8 shipment + config.json, tokenizer.json, tokenizer_config.json from LLama3 file + manual changes to finetuning.py
+- code: [v0.0.3](https://github.com/varunsatish/llama-recipes-fertility/releases/tag/v0.0.3) (Aug 8 shipment) + config.json, tokenizer.json, tokenizer_config.json from LLama3 file + manual changes to finetuning.py
 - model: Llama 3 8B, pickle
 - Written by Varun, with feedback from Matt [add names here if appropriate]
 
@@ -28,7 +28,7 @@ What could be better next time?
 ## Mon Aug 12 09:00 - 17:30 (AMS)
 
 - 1 nodes, 4 A100s per node
-- code: August 8 shipment
+- code: [v0.0.3](https://github.com/varunsatish/llama-recipes-fertility/releases/tag/v0.0.3) (Aug 8 shipment)
 - model: Llama 3 8B, pickle
 - Written by Varun, with feedback from Matt [add names here if appropriate]
 
