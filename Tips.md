@@ -1,1 +1,1 @@
-- If you want to change the sample size for the minimum working example, do that in src/llama_recipes/configs/datasets.py
+- If you want to change the sample size for the minimum working example, do that in src/llama_recipes/configs/datasets.py, MJS 2024-08-18
