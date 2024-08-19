@@ -26,7 +26,7 @@ What could be better next time?
 - Making sure all of our code is in the environment before our booking commences 
 - Incurring less technical debt
 - Test code on DELLA with 40GB GPU memory to prevent discrepancies when moving code to OSSC
-- Let jobs run through or let them stop gracefully (e.g., via exceptions or time limit) to prevent node crashing --> we should talk to SURF about this 
+- Let jobs on the OSSC run through or let them stop gracefully (e.g., via exceptions or time limit) to prevent node crashing --> we should talk to SURF about this 
 
 What manual code changes---if any---need to come out of the OSSC?
 
