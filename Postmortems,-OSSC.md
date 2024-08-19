@@ -13,7 +13,8 @@ What happened?
 - Learned that we need to manually specify using 72 GPUs in OSSC (using the slurm file)
 - Our throughput was originally very low (50 tps). We verified this was fixed after figuring out the CPU issue. Now we are getting around the same throughput in both Snellius and OSSC (~800 tps on minimum_working_example)
 - Juanky thinks this is still low -- need to troubleshoot more
-- Only 1 node was working 
+- Only 1 node was working --> apparently nodes on the OSSC (and Snellius) crash every now and then and they need to be rebooted by SURF (it says status: `drained`; in our case the crash was caused by canceling a running job; this works fine usually but apparently has a small risk of crashing a node
+- Initially, we thought GPU memory is a bottleneck (because we kept getting OOM errors) until, we figured out the CPU issue. We realized that A100s on DELLA have 80GB GPU memory while OSSC A100s only have 40GB memory
 
 What went well?
 - We sprinted and achieved a goal 
@@ -24,6 +25,8 @@ What could be better next time?
 - Tracking changes and tracking experiments
 - Making sure all of our code is in the environment before our booking commences 
 - Incurring less technical debt
+- Test code on DELLA with 40GB GPU memory to prevent discrepancies when moving code to OSSC
+- Let jobs run through or let them stop gracefully (e.g., via exceptions or time limit) to prevent node crashing --> we should talk to SURF about this 
 
 What manual code changes---if any---need to come out of the OSSC?
 
